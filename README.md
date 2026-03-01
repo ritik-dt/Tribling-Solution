@@ -1,2 +1,2 @@
 # Tribling-Solution
-it consultant and services provider
+IT consultant and services provider
